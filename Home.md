@@ -1,1 +1,1 @@
-Welcome to the cts-contest wiki!
+![Architecture](https://imgur.com/e19iXuu)
